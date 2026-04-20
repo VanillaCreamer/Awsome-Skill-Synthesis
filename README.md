@@ -15,6 +15,9 @@
 → A training-free framework that distills skills from conversations.
 
 ## 2. Skill Synthesis from Responses/Trajectories
+- (*Arxiv'26*) *SkillX: Efficient Skill Extraction and Retrieval from Agent Trajectories for Adaptive Plan Generation*  [[📝 Paper](https://arxiv.org/pdf/2604.04804)] [[💻 Code](https://github.com/zjunlp/SkillX)]  
+→ A framework that converts agent trajectories into a structured skill knowledge base for retrieval-augmented planning.
+
 - (*Arxiv'26*) *SKILLRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning*  [[📝 Paper](https://arxiv.org/pdf/2602.08234)] [[💻 Code](https://github.com/aiming-lab/SkillRL)]  
 → An RL framework that distills rollout trajectories into a hierarchical skill library and recursively evolves these skills during training.
 
