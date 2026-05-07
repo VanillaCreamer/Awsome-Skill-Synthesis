@@ -15,6 +15,9 @@
 → A training-free framework that distills skills from conversations.
 
 ## 2. Skill Synthesis from Responses/Trajectories
+- (*Arxiv'26*) *WebXSkill: Skill Learning for Autonomous Web Agents*  [[📝 Paper](https://arxiv.org/pdf/2604.13318)] [[💻 Code](https://github.com/aiming-lab/WebXSkill)]  
+→ A framework that mines reusable executable skills from web-agent trajectories and organizes them for deployment.
+
 - (*Arxiv'26*) *SKILLRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning*  [[📝 Paper](https://arxiv.org/pdf/2602.08234)] [[💻 Code](https://github.com/aiming-lab/SkillRL)]  
 → An RL framework that distills rollout trajectories into a hierarchical skill library and recursively evolves these skills during training.
 
